@@ -1,0 +1,22 @@
+# Definisi fungsi turunan
+def f(x,y):
+  return x + y - (x * y)
+
+# Definisi parameter awal
+x0 = 0.0
+y0 = 1.0
+h = 0.1
+nilai_acuan = 1.104817
+
+# Menghitung nilai y1 menggunakan metode Euler
+y1 = y0 + h * f(x0, y0)
+
+# Menghitung galat absolut
+galat_absolut = abs(nilai_acuan - y1)
+
+# Menampilkan hasil
+print("=" * 45)
+print("Hasil estimasi menggunakan metode Euler")
+print("=" * 45)
+print(f"Nilai y1       = {y1:.6f}")
+print(f"Galat absolut  = {galat_absolut:.6f}")
